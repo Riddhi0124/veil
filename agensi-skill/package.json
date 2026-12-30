@@ -1,0 +1,15 @@
+{
+  "name": "veil-agensi-redaction-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone local deterministic redaction skill for plain-text documents.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "shield": "node --experimental-strip-types scripts/redact.ts",
+    "test": "node --experimental-strip-types --test tests/redact.test.ts"
+  }
+}
